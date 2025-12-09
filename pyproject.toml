@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "market-etl-service"
+version = "0.1.0"
+description = "ETL microservice using FastAPI Hexagonal Architecture and CoinGecko API"
+authors = ["racuna <rodrigoacuna.dev@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.124.0"
+uvicorn = "^0.38.0"
+sqlalchemy = "^2.0.44"
+alembic = "^1.17.2"
+apscheduler = "^3.11.1"
+requests = "^2.32.5"
+python-dotenv = "^1.2.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
